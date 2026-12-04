@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Libre+Franklin:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { @apply bg-paper text-ink font-sans antialiased; }
+::selection { background: #0a0a0a; color: #fff; }
+
+@layer components {
+  .wrap { @apply mx-auto max-w-site px-5 sm:px-8; }
+  .eyebrow { @apply text-xs font-semibold uppercase tracking-[0.18em] text-muted; }
+  .h-display { @apply font-display font-extrabold tracking-tight leading-[0.98]; }
+  .btn { @apply inline-flex items-center justify-center gap-2 border border-ink px-6 py-3.5 text-sm font-semibold uppercase tracking-[0.12em] transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-ink; }
+  .btn-dark { @apply btn bg-ink text-paper hover:bg-paper hover:text-ink; }
+  .btn-light { @apply btn bg-paper text-ink hover:bg-ink hover:text-paper; }
+  .btn-invert { @apply btn border-paper bg-paper text-ink hover:bg-ink hover:text-paper; }
+  .field { @apply w-full border border-line bg-paper px-4 py-3 text-base text-ink placeholder:text-muted/70 focus:border-ink focus:outline-none; }
+  .rich p { @apply mb-4 leading-relaxed; }
+  .rich h3 { @apply mt-8 mb-3 font-display text-xl font-bold; }
+  .rich ul { @apply mb-5 space-y-2; }
+
+  .rich ul li::before { content: ''; @apply absolute left-0 top-[0.65em] h-[2px] w-3 bg-ink; }
+  .rich ul li { @apply relative pl-6; }
+  .rich ol li { @apply pl-1; }
+}

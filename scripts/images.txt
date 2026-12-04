@@ -1,0 +1,15 @@
+# local file name | Shopify Files URL (copied once from the old Shopify store)
+logo.png|https://cdn.shopify.com/s/files/1/1110/4980/2077/files/Aximiz_Marketing_inverted.png?v=1789414608
+social-media.jpg|https://cdn.shopify.com/s/files/1/1110/4980/2077/files/48068.png?v=1789390548
+google-business-profile.jpg|https://cdn.shopify.com/s/files/1/1110/4980/2077/files/48067.png?v=1789390550
+brand-consulting.jpg|https://cdn.shopify.com/s/files/1/1110/4980/2077/files/48064.png?v=1789323964
+marketing-consulting.jpg|https://cdn.shopify.com/s/files/1/1110/4980/2077/files/48066.png?v=1789390546
+website-development.jpg|https://cdn.shopify.com/s/files/1/1110/4980/2077/files/48223.png?v=1789391995
+print.jpg|https://cdn.shopify.com/s/files/1/1110/4980/2077/files/brochure_print.png?v=1789311433
+about-team-at-work.jpg|https://cdn.shopify.com/s/files/1/1110/4980/2077/files/46338.png?v=1788628643
+about-team.jpg|https://cdn.shopify.com/s/files/1/1110/4980/2077/files/48011.png?v=1789308067
+blog-posting-strategy.jpg|https://cdn.shopify.com/s/files/1/1110/4980/2077/files/sc_strategy.png?v=1789311445
+blog-shopify-cost.jpg|https://cdn.shopify.com/s/files/1/1110/4980/2077/files/shpify_cost.png?v=1789311429
+blog-brochure-print.jpg|https://cdn.shopify.com/s/files/1/1110/4980/2077/files/brochure_print.png?v=1789311433
+blog-bad-review.jpg|https://cdn.shopify.com/s/files/1/1110/4980/2077/files/bad_answer.png?v=1789311436
+blog-google-profile.jpg|https://cdn.shopify.com/s/files/1/1110/4980/2077/files/48044.png?v=1789312704

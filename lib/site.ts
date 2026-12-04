@@ -1,0 +1,44 @@
+// Site-wide details. Change an email address or phone number here and it updates everywhere.
+export const site = {
+  name: 'Aximiz Marketing',
+  legalName: 'Aximiz Marketing Ltd',
+  tagline: 'REACH - ENGAGE - GROW',
+  taglineLong: 'REACH US - ENGAGE YOUR MARKET - GROW YOUR BUSINESS',
+  url: process.env.NEXT_PUBLIC_SITE_URL || 'https://aximizmarketing.vercel.app',
+  phone: '+44 1384 438989',
+  phoneHref: 'tel:+441384438989',
+  // These addresses only work once the aximizmarketing.co.uk domain and its mailboxes exist.
+  emails: {
+    hello: 'hello@aximizmarketing.co.uk',
+    legal: 'legal@aximizmarketing.co.uk',
+    careers: 'careers@aximizmarketing.co.uk',
+  },
+  address: ['6 Darwin House, Second Avenue', 'Pensnett Trading Estate, Kingswinford, England, DY6 7YB.'],
+  hours: ['Monday–Friday: 10:00–17:00', 'Saturday–Sunday: Closed'],
+  printSite: 'https://www.aximiz.co.uk',
+};
+
+export const mainNav = [
+  { label: 'Services', href: '/collections' },
+  { label: 'About us', href: '/pages/about-us' },
+  { label: 'Blog', href: '/blogs/marketing' },
+  { label: 'FAQ', href: '/pages/faq' },
+  { label: 'Contact us', href: '/pages/contact' },
+];
+
+export const footerServices = [
+  { label: 'Brand Consulting', href: '/pages/brand-consulting' },
+  { label: 'Marketing Consulting', href: '/pages/marketing-consulting' },
+  { label: 'Google Business Profile', href: '/pages/google-business-profile' },
+  { label: 'Website development', href: '/pages/website-development' },
+  { label: 'Social Media Management', href: '/pages/social-media-management' },
+];
+
+export const footerCompany = [
+  { label: 'About us', href: '/pages/about-us' },
+  { label: 'Careers', href: '/pages/careers' },
+  { label: 'FAQ', href: '/pages/faq' },
+  { label: 'Privacy policy', href: '/pages/privacy-policy' },
+  { label: 'Terms of service', href: '/pages/terms-of-service' },
+  { label: 'Contact us', href: '/pages/contact' },
+];
