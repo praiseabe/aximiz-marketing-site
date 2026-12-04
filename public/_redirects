@@ -1,0 +1,12 @@
+# Old Shopify addresses → new pages (Cloudflare Pages format)
+/blogs/news                  /blogs/marketing              301
+/blogs/news/*                /blogs/marketing              301
+/collections/*               /collections                  301
+/policies/privacy-policy     /pages/privacy-policy         301
+/policies/terms-of-service   /pages/terms-of-service       301
+/pages/websites-development  /pages/website-development    301
+/search                      /                             302
+/cart                        /                             302
+/account                     /                             302
+/account/*                   /                             302
+/products/*                  /collections                  302
