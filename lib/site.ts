@@ -4,7 +4,7 @@ export const site = {
   legalName: 'Aximiz Marketing Ltd',
   tagline: 'REACH - ENGAGE - GROW',
   taglineLong: 'REACH US - ENGAGE YOUR MARKET - GROW YOUR BUSINESS',
-  url: process.env.NEXT_PUBLIC_SITE_URL || 'https://aximiz-marketing-site.pages.dev',
+  url: process.env.NEXT_PUBLIC_SITE_URL || 'https://aximiz-marketing-site.muddy-grass-feab.workers.dev',
   phone: '+44 1384 438989',
   phoneHref: 'tel:+441384438989',
   // These addresses only work once the aximizmarketing.co.uk domain and its mailboxes exist.
