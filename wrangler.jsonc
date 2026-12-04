@@ -1,0 +1,11 @@
+// Cloudflare Workers settings: serves the static site from the `out` folder
+// that `npx next build` creates. Old Shopify links are redirected in public/_redirects.
+{
+  "name": "aximiz-marketing-site",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./out",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
