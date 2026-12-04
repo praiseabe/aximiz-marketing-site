@@ -1,5 +1,6 @@
 import Link from 'next/link';
-import { footerCompany, footerServices, site } from '@/lib/site';
+import { footerCompany, footerServices, site, socials } from '@/lib/site';
+import SocialIcon from '@/components/SocialIcon';
 
 export default function Footer() {
   return (
@@ -9,6 +10,21 @@ export default function Footer() {
           <img src="/images/logo.png" alt="Aximiz Marketing" className="h-16 w-auto" />
           <p className="mt-6 font-display text-lg font-bold tracking-wide">{site.tagline}</p>
           <p className="mt-2 text-sm text-white/60">{site.taglineLong}</p>
+          <ul className="mt-8 flex gap-3" aria-label="Aximiz Marketing on social media">
+            {socials.map((s) => (
+              <li key={s.name}>
+                <a
+                  href={s.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`${s.name} (opens in a new tab)`}
+                  className="flex h-10 w-10 items-center justify-center border border-white/25 text-paper transition-colors hover:bg-paper hover:text-ink"
+                >
+                  <SocialIcon name={s.name} />
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
         <div className="md:col-span-3">
           <h2 className="eyebrow !text-white/50">Services</h2>

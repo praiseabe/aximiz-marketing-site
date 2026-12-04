@@ -42,3 +42,11 @@ export const footerCompany = [
   { label: 'Terms of service', href: '/pages/terms-of-service' },
   { label: 'Contact us', href: '/pages/contact' },
 ];
+
+// Social profiles (from the old Shopify theme). Remove a line to hide that icon.
+export const socials = [
+  { name: 'Instagram', href: 'https://www.instagram.com/aximizmarketing' },
+  { name: 'Facebook', href: 'https://www.facebook.com/profile.php?id=61594191432246' },
+  { name: 'LinkedIn', href: 'https://www.linkedin.com/in/aximiz-marketing-204010438' },
+  { name: 'X', href: 'https://x.com/aximizmarketing' },
+];
