@@ -33,16 +33,16 @@ export default function Home() {
     <>
       {/* Hero */}
       <section className="bg-ink text-paper">
-        <div className="wrap grid gap-14 pb-20 pt-16 sm:pt-24 lg:grid-cols-12 lg:gap-10 lg:pb-28">
+        <div className="wrap grid gap-12 pb-16 pt-12 sm:pt-16 lg:grid-cols-12 lg:items-end lg:gap-10 lg:pb-20">
           <div className="lg:col-span-7">
             <p className="font-display text-sm font-bold tracking-[0.3em] text-white/60">REACH — ENGAGE — GROW</p>
-            <h1 className="h-display mt-6 text-[3.2rem] sm:text-[5rem] lg:text-[5.4rem] xl:text-[6rem]">
+            <h1 className="h-display mt-5 text-[2.5rem] sm:text-[3.6rem] lg:text-[3.8rem] xl:text-[4.2rem]">
               Your Business.<br />Our Marketing.<br /><span className="text-white/45">Real Growth.</span>
             </h1>
-            <p className="mt-8 max-w-xl text-lg leading-relaxed text-white/75">
+            <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/75">
               Social media, local SEO, branding, websites and printed marketing — managed by one dedicated team to help your business attract more customers.
             </p>
-            <div className="mt-10 flex flex-wrap gap-4">
+            <div className="mt-8 flex flex-wrap gap-4">
               <Link href="/pages/contact" className="btn-invert">Book a free consultation</Link>
               <Link href="/collections" className="btn border-white/40 text-paper hover:border-paper">Explore our services</Link>
             </div>
