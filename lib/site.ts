@@ -4,18 +4,18 @@ export const site = {
   legalName: 'Aximiz Marketing Ltd',
   tagline: 'REACH - ENGAGE - GROW',
   taglineLong: 'REACH US - ENGAGE YOUR MARKET - GROW YOUR BUSINESS',
-  url: process.env.NEXT_PUBLIC_SITE_URL || 'https://aximiz-marketing-site.muddy-grass-feab.workers.dev',
+  url: process.env.NEXT_PUBLIC_SITE_URL || 'https://marketing.aximiz.co.uk',
   phone: '+44 1384 438989',
   phoneHref: 'tel:+441384438989',
-  // These addresses only work once the aximizmarketing.co.uk domain and its mailboxes exist.
+  // These addresses work once marketing.aximiz.co.uk email is set up in Zoho (after the DNS moves to Cloudflare).
   emails: {
-    hello: 'hello@aximizmarketing.co.uk',
-    legal: 'legal@aximizmarketing.co.uk',
-    careers: 'careers@aximizmarketing.co.uk',
+    hello: 'hello@marketing.aximiz.co.uk',
+    legal: 'legal@marketing.aximiz.co.uk',
+    careers: 'careers@marketing.aximiz.co.uk',
   },
   address: ['6 Darwin House, Second Avenue', 'Pensnett Trading Estate, Kingswinford, England, DY6 7YB.'],
   hours: ['Monday–Friday: 10:00–17:00', 'Saturday–Sunday: Closed'],
-  printSite: 'https://www.aximiz.co.uk',
+  printSite: 'https://printing.aximiz.co.uk',
 };
 
 export const mainNav = [

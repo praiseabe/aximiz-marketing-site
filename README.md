@@ -5,7 +5,11 @@ Next.js + Tailwind, exported as static pages and hosted free on Cloudflare. Move
 ## Cloudflare settings (Workers, static assets)
 - Build command: `npx next build`
 - Deploy command: `npx wrangler deploy` (reads `wrangler.jsonc`, which serves the `out` folder)
-- Build variables: `NEXT_PUBLIC_WEB3FORMS_KEY` (and `NEXT_PUBLIC_SITE_URL` once the domain is connected)
+- Build variables: `NEXT_PUBLIC_WEB3FORMS_KEY`, `NEXT_PUBLIC_SITE_URL=https://marketing.aximiz.co.uk`
+
+## Domain and email
+The site's address is https://marketing.aximiz.co.uk. It is connected as a Worker Custom Domain (Worker → Settings → Domains & Routes), which needs aximiz.co.uk's DNS to be on Cloudflare (planned after the print store launch). Until then the site runs at aximiz-marketing-site.muddy-grass-feab.workers.dev.
+Contact addresses (hello@, legal@, careers@marketing.aximiz.co.uk) are Zoho Mail on the marketing.aximiz.co.uk subdomain; go live on the domain only once that email works.
 
 ## Where to edit things
 - Phone, emails, address, opening hours: `lib/site.ts`

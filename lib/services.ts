@@ -108,7 +108,7 @@ export const enquiryReassurance = [
 export const serviceCatalogue = [
   { title: 'Social media management', text: 'From £149. Planned, produced, posted and replied to, so your channels stay active without you doing it at 11pm.', href: '/pages/social-media-management', image: '/images/social-media.jpg' },
   { title: 'Google Business Profile', text: 'From £199. The listing local customers see first, kept accurate, updated weekly and with every review answered.', href: '/pages/google-business-profile', image: '/images/google-business-profile.jpg' },
-  { title: 'Printed materials', text: 'From £19. Brochures, menus, signage and packaging, from print-ready artwork to boxes delivered at your door.', href: 'https://www.aximiz.co.uk', image: '/images/print.jpg', external: true },
+  { title: 'Printed materials', text: 'From £19. Brochures, menus, signage and packaging, from print-ready artwork to boxes delivered at your door.', href: 'https://printing.aximiz.co.uk', image: '/images/print.jpg', external: true },
   { title: 'Brand consulting', text: 'From £499. Positioning, identity and guidelines that make everything you put out look like one company.', href: '/pages/brand-consulting', image: '/images/brand-consulting.jpg' },
   { title: 'Marketing consulting', text: 'From £299. A costed strategy and measurement plan for your team to run, with us advising along the way.', href: '/pages/marketing-consulting', image: '/images/marketing-consulting.jpg' },
   { title: 'Website development', text: 'From £699. A Shopify store built to sell, set up for UK VAT and shipping, and handed over with training.', href: '/pages/website-development', image: '/images/website-development.jpg' },
